@@ -1,8 +1,8 @@
-## Introduction
+### Introduction
 
 The Damn thing was made to be live, concrete, and direct. What's with all the UI Builders??? Morphic IS a UI Builder!!!
 
-## Details
+### Details
 
 ImageMorph
 * Initially show a default form, like a grayed out question mark
