@@ -4,7 +4,7 @@ What would the best practice be in Smalltalk to stub out things like DateAndTime
 
 You want to say something like, "pretend it's 1/1/2013 @ 9am". How do you say that? You need to intercept something. Where do you intervene?
 
-###Options:
+##Options
 ####myObject>>#now - like the Ultra Thin GUI pattern
 * Pro: no implementation details exposed (e.g. that we're sending #now to DateAndTime)
 * Con: we're not testing that the message gets sent e.g. that we have a one-liner #now ^ DateAndTime now
