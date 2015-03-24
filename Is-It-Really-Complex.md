@@ -1,0 +1,1 @@
+Talk Alan Kay gave at Qualcomm https://www.youtube.com/watch?v=ubaX1Smg6pY
