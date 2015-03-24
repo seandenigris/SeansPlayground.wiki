@@ -1,1 +1,7 @@
 [[OcrToObjects]]
+[[Self]]
+[[UIRequirements]]
+[[MorphicDirectConstruction]]
+[[TestDoublesforCoreObjects]]
+[[ScreencastMorph]]
+[[DateAndTime]]
