@@ -5,3 +5,4 @@
 - [[TestDoublesforCoreObjects]]
 - [[ScreencastMorph]]
 - [[DateAndTime]]
+- [[BluePlane]]
