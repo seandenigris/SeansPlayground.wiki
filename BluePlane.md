@@ -1,0 +1,1 @@
+- [[Pseudo time]] is a much better idea than Semaphores (but the ones who invented it weren't as esteemed) - [[Is It Really Complex]] by Alan Kay
