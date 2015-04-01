@@ -6,4 +6,3 @@
 - [[ScreencastMorph]]
 - [[DateAndTime]]
 - [[BluePlane]]
-- [[Pharo]]
